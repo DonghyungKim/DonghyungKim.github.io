@@ -8,21 +8,21 @@
 # at the top of the post. Linking an empty category gives a 404 page.
 layout: page
 title: topics
-nav: false
+nav: true
 nav_order: 2
 dropdown: true
 sitemap: false
 children:
-  # - title: Mechanics
-  #   permalink: /blog/category/mechanics/
-  # - title: Planning
-  #   permalink: /blog/category/planning/
-  # - title: Control
-  #   permalink: /blog/category/control/
-  # - title: Manipulation
-  #   permalink: /blog/category/manipulation/
-  # - title: Learning
-  #   permalink: /blog/category/learning/
-  # - title: Software
-  #   permalink: /blog/category/software/
+  - title: Mechanics
+    permalink: /blog/category/mechanics/
+  - title: Planning
+    permalink: /blog/category/planning/
+  - title: Control
+    permalink: /blog/category/control/
+  - title: Manipulation
+    permalink: /blog/category/manipulation/
+  - title: Learning
+    permalink: /blog/category/learning/
+  - title: Software
+    permalink: /blog/category/software/
 ---
